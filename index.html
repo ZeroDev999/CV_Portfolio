@@ -4,111 +4,180 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apiwat | FiveM Developer Portfolio</title>
+    <title>Apiwat Panpradap | FiveM Developer Portfolio</title>
+    
+    <meta name="description" content="Apiwat Panpradap (Ikkyu) - FiveM Developer specializing in Lua, JS, and Full-stack Architecture.">
+    <meta property="og:title" content="Apiwat Panpradap | FiveM Portfolio">
+    <meta property="og:description" content="Professional FiveM Server Development & Advanced Bug Resolution.">
+    <meta property="og:type" content="website">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
 
     <style>
-        ::-webkit-scrollbar {
-            display: none;
+        body { font-family: 'Inter', 'Kanit', sans-serif; opacity: 0; animation: fadeIn 1s ease-in forwards; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+        
+        ::-webkit-scrollbar { display: none; }
+        html { -ms-overflow-style: none; scrollbar-width: none; scroll-behavior: smooth; }
+
+        .glass {
+            background: rgba(31, 41, 55, 0.4);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
         }
 
-        html {
-            -ms-overflow-style: none; 
-            scrollbar-width: none; 
-            scroll-behavior: smooth;
+        .gradient-text {
+            background: linear-gradient(90deg, #60a5fa, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-glow {
+            position: absolute;
+            top: -10%;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80%;
+            height: 500px;
+            background: radial-gradient(circle, rgba(37, 99, 235, 0.12) 0%, rgba(0, 0, 0, 0) 70%);
+            z-index: -1;
+        }
+
+        .card-hover { transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            border-color: rgba(96, 165, 250, 0.4);
+            background: rgba(31, 41, 55, 0.6);
+            box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.7);
         }
     </style>
 </head>
 
-<body class="bg-gray-900 text-gray-100 font-sans">
+<body class="bg-[#080b14] text-gray-200 selection:bg-blue-500/30">
 
-    <header class="py-20 bg-gradient-to-r from-blue-900 to-black text-center px-4">
-        <h1 class="text-5xl font-bold mb-2">Apiwat Panpradap</h1>
-        <p class="text-xl text-blue-400">FiveM Developer & Full-stack</p>
+    <div class="hero-glow"></div>
+
+    <header class="relative pt-32 pb-20 text-center px-6">
+        <div class="inline-block px-4 py-1.5 mb-8 text-xs font-bold tracking-[0.2em] text-blue-400 uppercase bg-blue-500/10 border border-blue-500/20 rounded-full">
+            Available for New Projects
+        </div>
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-6 tracking-tight text-white leading-tight">
+            Apiwat <span class="gradient-text">Panpradap</span>
+        </h1>
         
-        <div class="mt-8 flex justify-center gap-4">
-            <a href="https://discord.com/users/1288038837603405879" target="_blank" class="bg-blue-600 hover:bg-blue-700 px-8 py-3 rounded-full transition flex items-center shadow-lg transform hover:scale-105">
-                <i class="fab fa-discord mr-2 text-xl"></i> Discord
+        <div class="flex flex-col sm:flex-row justify-center items-center gap-5">
+            <a href="https://discord.com/users/1288038837603405879" target="_blank" 
+               class="glass hover:bg-blue-600 hover:text-white px-10 py-4 rounded-2xl transition-all duration-300 flex items-center font-bold text-blue-400 group w-full sm:w-auto justify-center">
+                <i class="fab fa-discord mr-3 text-2xl group-hover:rotate-12 transition-transform"></i> 
+                Connect Discord
             </a>
         </div>
     </header>
 
-    <main class="max-w-5xl mx-auto px-6 py-12">
+    <main class="max-w-5xl mx-auto px-6 pb-32">
 
-        <section class="mb-16">
-            <h2 class="text-3xl font-bold border-l-4 border-blue-500 pl-4 mb-8 text-white">Technical Skills</h2>
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
-                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-blue-500 transition shadow-md">
-                    <i class="fab fa-lua text-4xl text-blue-400 mb-3"></i>
-                    <p class="font-bold">Lua</p>
+        <section class="mb-32">
+            <div class="flex items-center gap-4 mb-12">
+                <h2 class="text-sm font-black text-blue-500 uppercase tracking-[0.3em]">Core Technologies</h2>
+                <div class="h-[1px] flex-grow bg-gradient-to-r from-blue-500/50 to-transparent"></div>
+            </div>
+            
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass p-8 rounded-[2rem] text-center card-hover">
+                    <div class="">
+                        <i class="fab fa-lua text-3xl text-blue-400"></i>
+                    </div>
+                    <p class="font-bold text-white tracking-wide">Lua</p>
+                    <p class="text-xs text-gray-500 mt-2 uppercase tracking-widest font-semibold">System Logic</p>
                 </div>
-                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-blue-500 transition shadow-md">
-                    <i class="fab fa-js text-4xl text-yellow-400 mb-3"></i>
-                    <p class="font-bold">JavaScript</p>
+                <div class="glass p-8 rounded-[2rem] text-center card-hover">
+                    <div class="w-14 h-14 bg-yellow-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fab fa-js text-3xl text-yellow-400"></i>
+                    </div>
+                    <p class="font-bold text-white tracking-wide">JavaScript</p>
+                    <p class="text-xs text-gray-500 mt-2 uppercase tracking-widest font-semibold">NUI Interfaces</p>
                 </div>
-                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-blue-500 transition shadow-md">
-                    <i class="fas fa-database text-4xl text-green-400 mb-3"></i>
-                    <p class="font-bold">MySQL</p>
+                <div class="glass p-8 rounded-[2rem] text-center card-hover">
+                    <div class="w-14 h-14 bg-green-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-database text-3xl text-green-400"></i>
+                    </div>
+                    <p class="font-bold text-white tracking-wide">MySQL</p>
+                    <p class="text-xs text-gray-500 mt-2 uppercase tracking-widest font-semibold">Data Storage</p>
                 </div>
-                <div class="bg-gray-800 p-6 rounded-xl border border-gray-700 text-center hover:border-blue-500 transition shadow-md">
-                    <i class="fab fa-react text-4xl text-cyan-400 mb-3"></i>
-                    <p class="font-bold">React</p>
+                <div class="glass p-8 rounded-[2rem] text-center card-hover">
+                    <div class="w-14 h-14 bg-cyan-500/10 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                        <i class="fab fa-react text-3xl text-cyan-400"></i>
+                    </div>
+                    <p class="font-bold text-white tracking-wide">React</p>
+                    <p class="text-xs text-gray-500 mt-2 uppercase tracking-widest font-semibold">Modern UI</p>
                 </div>
             </div>
         </section>
 
-        <section class="mb-16">
-            <h2 class="text-3xl font-bold border-l-4 border-blue-500 pl-4 mb-8 text-white">Projects & Experience</h2>
+        <section class="mb-32">
+            <div class="flex items-center gap-4 mb-12">
+                <h2 class="text-sm font-black text-blue-500 uppercase tracking-[0.3em]">Featured Experience</h2>
+                <div class="h-[1px] flex-grow bg-gradient-to-r from-blue-500/50 to-transparent"></div>
+            </div>
             
-            <div class="space-y-6">
-                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-blue-500 transition shadow-xl">
-                    <div class="flex justify-between items-start mb-4">
-                        <h3 class="text-2xl font-bold text-blue-400 leading-tight">Full FiveM Server Development<br><span class="text-lg text-gray-300 font-normal">(20% to 100%)</span></h3>
-                        <span class="bg-green-900 text-green-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">Project Lead</span>
+            <div class="grid gap-10">
+                <div class="glass p-10 rounded-[2.5rem] card-hover relative overflow-hidden group border-l-4 border-l-blue-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start gap-6 mb-8">
+                        <div>
+                            <h3 class="text-3xl font-bold text-white mb-2 tracking-tight">FiveM Server Architecture</h3>
+                            <p class="text-blue-400 font-semibold tracking-wide uppercase text-xs">Full-Stack Development (20% → 100%)</p>
+                        </div>
+                        <div class="px-4 py-1.5 rounded-full bg-green-500/10 text-green-400 text-[10px] font-black uppercase tracking-tighter border border-green-500/20">Production Ready</div>
                     </div>
-                    <p class="text-gray-400 leading-relaxed mb-6">
-                        รับผิดชอบการพัฒนาเซิร์ฟเวอร์ FiveM ตั้งแต่เริ่มต้น โดยนำสคริปต์พื้นฐาน (20%) มาต่อยอดและพัฒนาจนเสร็จสมบูรณ์พร้อมเปิดให้บริการ (100%) 
-                        ครอบคลุมการจัดการ Core Framework (ESX/QBCore), การปรับแต่งสคริปต์ให้เข้ากับธีมเซิร์ฟเวอร์, การทำ NUI/UI, 
-                        การจัดการโครงสร้างฐานข้อมูล และการทดสอบระบบก่อนเปิดจริงเพื่อให้มั่นใจในความเสถียร
+                    <p class="text-gray-400 leading-relaxed text-lg mb-10">
+                        รับผิดชอบการพัฒนาเซิร์ฟเวอร์ FiveM ตั้งแต่เริ่มต้น โดยนำสคริปต์พื้นฐาน (20%) มาต่อยอดและพัฒนาจนเสร็จสมบูรณ์พร้อมเปิดให้บริการ (100%) ครอบคลุมการจัดการ Core Framework (ESX/QBCore), การปรับแต่งสคริปต์ให้เข้ากับธีมเซิร์ฟเวอร์, การทำ NUI/UI, การจัดการโครงสร้างฐานข้อมูล และการทดสอบระบบก่อนเปิดจริงเพื่อให้มั่นใจในความเสถียร
                     </p>
                     <div class="flex flex-wrap gap-2">
-                        <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded">Server Setup</span>
-                        <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded">System Integration</span>
-                        <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded">OneSync</span>
+                        <span class="px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-bold text-gray-400">Optimization</span>
+                        <span class="px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-bold text-gray-400">Automation</span>
+                        <span class="px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-bold text-gray-400">Security</span>
                     </div>
                 </div>
 
-                <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-blue-500 transition shadow-xl">
-                    <div class="flex justify-between items-start mb-4">
-                        <h3 class="text-2xl font-bold text-blue-400">Bug Fixing & Script Improvement</h3>
-                        <span class="bg-orange-900 text-orange-200 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider shadow-sm">Troubleshooting</span>
+                <div class="glass p-10 rounded-[2.5rem] card-hover relative overflow-hidden group border-l-4 border-l-orange-500">
+                    <div class="flex flex-col md:flex-row justify-between items-start gap-6 mb-8">
+                        <div>
+                            <h3 class="text-3xl font-bold text-white mb-2 tracking-tight">Bug Resolution Specialist</h3>
+                            <p class="text-orange-400 font-semibold tracking-wide uppercase text-xs">Troubleshooting & Refactoring</p>
+                        </div>
                     </div>
-                    <p class="text-gray-400 leading-relaxed mb-6">
-                        วิเคราะห์และแก้ไขปัญหา Error ใน Console ทั้งฝั่ง Client และ Server ได้อย่างดี 
-                        แก้ไข Logic ของสคริปต์ที่มีข้อผิดพลาดให้ทำงานได้ถูกต้อง ปรับปรุงประสิทธิภาพของสคริปต์เก่าให้รองรับระบบใหม่ๆ 
-                        เพื่อให้เซิร์ฟเวอร์ทำงานลื่นไหลและไม่มีสะดุด
+                    <p class="text-gray-400 leading-relaxed text-lg mb-10">
+                        วิเคราะห์และแก้ไขปัญหา Error ใน Console ทั้งฝั่ง Client และ Server ได้อย่างดี แก้ไข Logic ของสคริปต์ที่มีข้อผิดพลาดให้ทำงานได้ถูกต้อง ปรับปรุงประสิทธิภาพของสคริปต์เก่าให้รองรับระบบใหม่ๆ เพื่อให้เซิร์ฟเวอร์ทำงานลื่นไหลและไม่มีสะดุด
                     </p>
                     <div class="flex flex-wrap gap-2">
-                        <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded">Bug Hunter</span>
-                        <span class="text-xs bg-gray-700 text-gray-300 px-3 py-1 rounded">Optimization</span>
+                        <span class="px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-bold text-gray-400">Debugging</span>
+                        <span class="px-4 py-2 rounded-xl bg-white/5 border border-white/5 text-xs font-bold text-gray-400">Logic Fix</span>
                     </div>
                 </div>
             </div>
         </section>
 
         <section>
-            <h2 class="text-3xl font-bold border-l-4 border-blue-500 pl-4 mb-8 text-white">Education</h2>
-            <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 shadow-md">
-                <p class="text-xl font-bold text-blue-400">Information Technology</p>
-                <p class="text-gray-300 text-lg">Nakhon Pathom Vocational College</p>
+            <div class="glass p-12 rounded-[3rem] flex flex-col md:flex-row items-center gap-10 border border-blue-500/10">
+                <div class="w-24 h-24 bg-blue-500/10 rounded-full flex items-center justify-center shrink-0 shadow-[0_0_50px_-10px_rgba(59,130,246,0.3)]">
+                    <i class="fas fa-graduation-cap text-4xl text-blue-400"></i>
+                </div>
+                <div class="text-center md:text-left">
+                    <h2 class="text-xs font-black text-blue-500 uppercase tracking-[0.4em] mb-3">Academic Background</h2>
+                    <p class="text-3xl font-bold text-white mb-2 leading-tight">Information Technology</p>
+                    <p class="text-gray-400 text-xl font-medium">Nakhon Pathom Vocational College</p>
+                </div>
             </div>
         </section>
 
     </main>
 
-    <footer class="text-center py-12 border-t border-gray-800 text-gray-500 text-sm">
-        <p>© 2026 Ikkyu Portfolio. Built with Heart and Lua.</p>
+    <footer class="text-center py-20 border-t border-white/5 relative overflow-hidden">
+        <p class="text-gray-500 font-bold tracking-widest text-[10px] uppercase mb-4 opacity-50">Handcrafted by Ikkyu</p>
+        <p class="text-gray-600 text-xs tracking-widest">© 2026 APIWAT PANPRADAP. ALL RIGHTS RESERVED.</p>
     </footer>
 
 </body>
